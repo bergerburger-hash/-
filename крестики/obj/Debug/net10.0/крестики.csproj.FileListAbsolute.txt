@@ -1,0 +1,14 @@
+V:\VS Project\крестики\obj\Debug\net10.0\крестики.GeneratedMSBuildEditorConfig.editorconfig
+V:\VS Project\крестики\obj\Debug\net10.0\крестики.AssemblyInfoInputs.cache
+V:\VS Project\крестики\obj\Debug\net10.0\крестики.AssemblyInfo.cs
+V:\VS Project\крестики\obj\Debug\net10.0\крестики.csproj.CoreCompileInputs.cache
+V:\VS Project\крестики\bin\Debug\net10.0\крестики.exe
+V:\VS Project\крестики\bin\Debug\net10.0\крестики.deps.json
+V:\VS Project\крестики\bin\Debug\net10.0\крестики.runtimeconfig.json
+V:\VS Project\крестики\bin\Debug\net10.0\крестики.dll
+V:\VS Project\крестики\bin\Debug\net10.0\крестики.pdb
+V:\VS Project\крестики\obj\Debug\net10.0\крестики.dll
+V:\VS Project\крестики\obj\Debug\net10.0\refint\крестики.dll
+V:\VS Project\крестики\obj\Debug\net10.0\крестики.pdb
+V:\VS Project\крестики\obj\Debug\net10.0\крестики.genruntimeconfig.cache
+V:\VS Project\крестики\obj\Debug\net10.0\ref\крестики.dll
