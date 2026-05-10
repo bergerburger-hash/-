@@ -32,7 +32,7 @@ class Program
 
         while (true)
         {
-            
+            // можно вставить после этой строки "Console.Clear();" что бы очищался терминал и выглядело более окуратно но не будет видна последовательность ходов
             DrawBoard();
 
             Console.WriteLine($"Ход игрока: {currentPlayer}");
